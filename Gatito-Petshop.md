@@ -1,4 +1,6 @@
-Informações sobre o Petshop Gatito.
+# Informações sobre o Petshop Gatito.
+
+## Briefing sobre a marca
 
 Foi necessário fazer uma entrevista com a dona do negócio, para uso em cursos pertinentes a itens de identidade visual (logo, cor). Os briefings acabaram retratando um pequeno histórico da empresa ao longo dos cursos, desde o início até expandir para uma loja de maior alcance, serviços veterinários e e-commerce.
 
@@ -10,6 +12,6 @@ Briefing [1607 - Design de Logo Utilizando a Proporção Áurea](https://cursos.
 
 Há também uma apresentação que resume características da empresa e sua identidade.
 
-[Apresentação das cores da Gatito Petshop - Arquivo PDF](https://github.com/alura-instrutores/gatito_petshop/blob/design/identidade_visual/Cores/entrega_Gatito.pdf)
+[Apresentação das cores da Gatito Petshop - Arquivo PDF](https://github.com/alura-instrutores/gatito_petshop/blob/design/identidade_visual/Cores/entrega_Gatito.pdf) também do curso 1545.
 
 
