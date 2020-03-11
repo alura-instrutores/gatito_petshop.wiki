@@ -14,4 +14,4 @@ Há também uma apresentação que resume características da empresa e sua iden
 
 [Apresentação das cores da Gatito Petshop - Arquivo PDF](https://github.com/alura-instrutores/gatito_petshop/blob/design/identidade_visual/Cores/entrega_Gatito.pdf) também do curso 1545.
 
-
+O trabalho de desenvolvimento visual da marca está descrito na página de [design - identidade visual](https://github.com/alura-instrutores/gatito_petshop/wiki/Design), desta wiki.
