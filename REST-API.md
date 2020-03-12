@@ -1,0 +1,18 @@
+# API REST
+
+
+### Cursos relacionados
+
+1383- [Rest com NodeJS: API com Express e MySQL](https://cursos.alura.com.br/course/node-rest-api) - curso básico API Rest
+
+1506- [NodeJS: Streaming de dados e Repositório](https://cursos.alura.com.br/course/nodejs-streaming-dados) - curso de desenho de logo básico
+
+### Próximos passos
+
+ - Adicionar sistema de autenticação e autorização na API (http://www.passportjs.org/docs/ e https://www.npmjs.com/package/accesscontrol)
+ - Integrar com algum ORM, por exemplo Sequelize ou Mongoose
+ - Separar a estrutura de pastas por domínio de negócio
+ - Adicionar testes com Jest
+
+
+
