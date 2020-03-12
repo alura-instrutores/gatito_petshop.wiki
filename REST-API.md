@@ -10,6 +10,7 @@
 ### Próximos passos
 
  - Adicionar sistema de autenticação e autorização na API (http://www.passportjs.org/docs/ e https://www.npmjs.com/package/accesscontrol)
+ - validação e sanitização de Input ( https://express-validator.github.io/docs/ )
  - Integrar com algum ORM, por exemplo Sequelize ou Mongoose
  - Separar a estrutura de pastas por domínio de negócio
  - Adicionar testes com Jest
