@@ -8,6 +8,8 @@ Conforme evoluiu seu histórico, foram sendo contratados serviços para incremen
 
 Entendendo a Marca [1545 - Cores para Designers](https://cursos.alura.com.br/course/cores-para-seu-projeto/task/67500)
 
+Briefing em texto [1545 - Cores para Designers](https://github.com/alura-instrutores/gatito_petshop/blob/design/identidade_visual/Cores/briefing_Gatito.rtf)
+
 Briefing [1607 - Design de Logo Utilizando a Proporção Áurea](https://cursos.alura.com.br/course/design-logo-proporcao-aurea)
 
 Há também uma apresentação que resume características da empresa e sua identidade.
